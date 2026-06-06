@@ -68,7 +68,9 @@ MACOS-SPECIFIC NOTES
   - 'abox mount'/'abox unmount' (SSHFS) need a FUSE + sshfs install. Prefer the
     kext-less fuse-t (no System Extension approval or reboot, unlike macFUSE):
     'brew tap macos-fuse-t/homebrew-cask' then 'brew install fuse-t fuse-t-sshfs'.
-    Or use 'abox scp' to move files between the host and the VM.
+    Or use 'abox scp' to move files between the host and the VM or
+    'abox remote add <instance>:<path>' to work with a git repository inside the
+    VM from a host clone.
   - 'abox doctor' reports whether abox's PF anchor references are wired
     into /etc/pf.conf. The first 'abox start' adds them automatically.
   - 'abox teardown-pf' removes the anchor references (run before uninstall).
